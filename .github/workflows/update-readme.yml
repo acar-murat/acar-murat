@@ -1,28 +1,39 @@
-name: Update README
+name: Update profile
 
 on:
   push:
     branches: [main]
+    paths-ignore: ["README.md"]
   schedule:
-    - cron: "17 5 * * *"
+    - cron: "7 * * * *"          # hourly; commits only when something changed
   workflow_dispatch:
+  repository_dispatch:
+    types: [profile-update]       # lets other repos trigger an instant refresh
 
 permissions:
   contents: write
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: false
 
 jobs:
   update:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Refresh the recent pull requests
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build README
         env:
-          GH_TOKEN: ${{ github.token }}
-        run: bash scripts/update-readme.sh
+          GITHUB_TOKEN: ${{ github.token }}
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+        run: python scripts/build.py
       - name: Commit if it changed
         run: |
-          git diff --quiet && exit 0
+          git diff --quiet && { echo "No changes."; exit 0; }
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -am "Refresh recent pull requests"
+          git commit -am "Refresh profile"
           git push

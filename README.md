@@ -4,9 +4,11 @@ I build AI agents for telecom networks in the open with [OpenAN](https://github.
 
 ### Things I made
 
-- **[Maister](https://maister.onrender.com)**: a daily, Wordle-style game that trains system-design judgement for senior engineers. It has back-of-envelope estimation, swipe cards, timed tests and AI-written interview prep, in English and Turkish.
-- **[Dark-Knight](https://github.com/acar-murat/dark-knight)**: open-source dark mode for every website. It rewrites a site's own colours instead of inverting the page, so photos and brand colours stay natural. [On Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/dark-knight-vision/).
-- **[Ötüken](https://github.com/acar-murat/otuken)**: a 4v4 mobile hero brawler drawn from Turkic mythology. Unity and C#, and everything (arena, heroes, effects, sound, UI) is generated from code.
+<!-- projects starts -->
+- **[Maister](https://maister.onrender.com)**: a daily, Wordle-style game that trains system-design judgement for senior engineers. It has back-of-envelope estimation, swipe cards, timed tests and AI-written interview prep, in English and Turkish. <sub>v0.39.4 live</sub>
+- **[Dark-Knight](https://github.com/acar-murat/dark-knight)**: open-source dark mode for every website. It rewrites a site's own colours instead of inverting the page, so photos and brand colours stay natural. <sub>[v1.0.2 on Firefox Add-ons](https://addons.mozilla.org/firefox/addon/dark-knight-vision/) · updated 2026-11-23</sub>
+- **[Ötüken](https://github.com/acar-murat/otuken)**: a 4v4 mobile hero brawler drawn from Turkic mythology. Unity and C#, and everything (arena, heroes, effects, sound, UI) is generated from code. <sub>updated 2026-11-24</sub>
+<!-- projects ends -->
 
 ### Recently merged upstream
 
@@ -19,4 +21,14 @@ I build AI agents for telecom networks in the open with [OpenAN](https://github.
 - [feat(energy-saving-demo): add the Energy-Saving UC demo](https://github.com/project-openan/openan-demo/pull/47) · `project-openan/openan-demo` · 2026-11-26
 <!-- recent_prs ends -->
 
-<sub>This list updates itself every day.</sub>
+### Latest commits
+
+<!-- recent_commits starts -->
+- [Devetet:abolutelogathformtllaunhrelatveonemadeeveryOSlaunhfalwthEROFS()](https://github.com/acar-murat/otuken/commit/8152ce3bd71bdc26072cdaed438e4357af458d5c) · `otuken` · 2026-11-24
+- [Devetet:SafarontrollaunhandanOS18mulatornexttothenewetone()](https://github.com/acar-murat/otuken/commit/aabee73968f26f11aaf6fdd480ec5cc24b32cf86) · `otuken` · 2026-11-24
+- [Releae:attahonlytheAPKandthe.a()](https://github.com/acar-murat/otuken/commit/16ec15f70d4e1e97f613ceda3adf2bece3e51cc7) · `otuken` · 2026-11-24
+- [Devetet:oenSmulator.aotheheadlebootomlete,retrythelaunh()](https://github.com/acar-murat/otuken/commit/d9fc2bd482a8056eb79253da904658a6ebe69037) · `otuken` · 2026-11-24
+- [Semantveronng:VERSIONfletamtheaveronandbuldnumber,veronedflename,Releaeworflow,CHANGELOG()](https://github.com/acar-murat/otuken/commit/c10523d7f79720c6ad5dc8ee75c8f97937e26c37) · `otuken` · 2026-11-24
+<!-- recent_commits ends -->
+
+<sub>The lists above update themselves from <a href="profile.json">profile.json</a> and live data.</sub>

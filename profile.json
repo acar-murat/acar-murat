@@ -1,0 +1,25 @@
+{
+  "user": "acar-murat",
+  "bio": "Building AI agents for telecom networks with OpenAN. On the side: Maister, Dark-Knight and Ötüken.",
+  "projects": [
+    {
+      "name": "Maister",
+      "url": "https://maister.onrender.com",
+      "blurb": "a daily, Wordle-style game that trains system-design judgement for senior engineers. It has back-of-envelope estimation, swipe cards, timed tests and AI-written interview prep, in English and Turkish.",
+      "health": "https://maister.onrender.com/api/health"
+    },
+    {
+      "name": "Dark-Knight",
+      "repo": "acar-murat/dark-knight",
+      "blurb": "open-source dark mode for every website. It rewrites a site's own colours instead of inverting the page, so photos and brand colours stay natural.",
+      "amo": "dark-knight-vision"
+    },
+    {
+      "name": "Ötüken",
+      "repo": "acar-murat/otuken",
+      "blurb": "a 4v4 mobile hero brawler drawn from Turkic mythology. Unity and C#, and everything (arena, heroes, effects, sound, UI) is generated from code."
+    }
+  ],
+  "recent_prs": 6,
+  "recent_commits": 5
+}
