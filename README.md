@@ -7,7 +7,7 @@ I build AI agents for telecom networks in the open with [OpenAN](https://github.
 <!-- projects starts -->
 - **[Maister](https://maister.onrender.com)**: a daily, Wordle-style game that trains system-design judgement for senior engineers. It has back-of-envelope estimation, swipe cards, timed tests and AI-written interview prep, in English and Turkish. <sub>v0.39.5 live</sub>
 - **[Dark-Knight](https://github.com/acar-murat/dark-knight)**: open-source dark mode for every website. It rewrites a site's own colours instead of inverting the page, so photos and brand colours stay natural. <sub>[v1.0.2 on Firefox Add-ons](https://addons.mozilla.org/firefox/addon/dark-knight-vision/) · updated 2026-11-23</sub>
-- **[Ötüken](https://github.com/acar-murat/otuken)**: a 4v4 mobile hero brawler drawn from Turkic mythology. Unity and C#, and everything (arena, heroes, effects, sound, UI) is generated from code. <sub>updated 2026-11-24</sub>
+- **[Ötüken](https://github.com/acar-murat/otuken)**: a 4v4 mobile hero brawler drawn from Turkic mythology. Unity and C#, and everything (arena, heroes, effects, sound, UI) is generated from code. <sub>updated 2026-12-08</sub>
 <!-- projects ends -->
 
 ### Recently merged upstream
