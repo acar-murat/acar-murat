@@ -82,7 +82,8 @@ def recent_commits(user, n):
     commits.sort(key=lambda t: t[0], reverse=True)
     out = []
     for date, repo, c in commits[:n]:
-        msg = re.sub(r"s*[(skip ci|ci skip)]|s*((skip ci|ci skip))", "", c["commit"]["message"].splitlines()[0]).replace("[", "(").replace("]", ")")
+        msg = re.sub(r"\s*[\[(](skip ci|ci skip)[\])]", "", c["commit"]["message"].splitlines()[0])
+        msg = msg.replace("[", "(").replace("]", ")")
         if len(msg) > 90:
             msg = msg[:87] + "…"
         out.append(f"- [{msg}]({c['html_url']}) · `{repo}` · {day(date)}")

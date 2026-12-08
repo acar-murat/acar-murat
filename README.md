@@ -24,11 +24,11 @@ I build AI agents for telecom networks in the open with [OpenAN](https://github.
 ### Latest commits
 
 <!-- recent_commits starts -->
-- [Devetet:abolutelogathformtllaunhrelatveonemadeeveryOSlaunhfalwthEROFS()](https://github.com/acar-murat/otuken/commit/8152ce3bd71bdc26072cdaed438e4357af458d5c) · `otuken` · 2026-11-24
-- [Devetet:SafarontrollaunhandanOS18mulatornexttothenewetone()](https://github.com/acar-murat/otuken/commit/aabee73968f26f11aaf6fdd480ec5cc24b32cf86) · `otuken` · 2026-11-24
-- [Releae:attahonlytheAPKandthe.a()](https://github.com/acar-murat/otuken/commit/16ec15f70d4e1e97f613ceda3adf2bece3e51cc7) · `otuken` · 2026-11-24
-- [Devetet:oenSmulator.aotheheadlebootomlete,retrythelaunh()](https://github.com/acar-murat/otuken/commit/d9fc2bd482a8056eb79253da904658a6ebe69037) · `otuken` · 2026-11-24
-- [Semantveronng:VERSIONfletamtheaveronandbuldnumber,veronedflename,Releaeworflow,CHANGELOG()](https://github.com/acar-murat/otuken/commit/c10523d7f79720c6ad5dc8ee75c8f97937e26c37) · `otuken` · 2026-11-24
+- [Device test: absolute log paths for simctl launch (relative ones made every iOS launch …](https://github.com/acar-murat/otuken/commit/8152ce3bd71bdc26072cdaed438e4357af458d5c) · `otuken` · 2026-11-24
+- [Device test: Safari control launch and an iOS 18 simulator next to the newest one](https://github.com/acar-murat/otuken/commit/aabee73968f26f11aaf6fdd480ec5cc24b32cf86) · `otuken` · 2026-11-24
+- [Release: attach only the APK and the .ipa](https://github.com/acar-murat/otuken/commit/16ec15f70d4e1e97f613ceda3adf2bece3e51cc7) · `otuken` · 2026-11-24
+- [Device test: open Simulator.app so the headless boot completes, retry the launch](https://github.com/acar-murat/otuken/commit/d9fc2bd482a8056eb79253da904658a6ebe69037) · `otuken` · 2026-11-24
+- [Semantic versioning: VERSION file stamps the app version and build numbers, versioned f…](https://github.com/acar-murat/otuken/commit/c10523d7f79720c6ad5dc8ee75c8f97937e26c37) · `otuken` · 2026-11-24
 <!-- recent_commits ends -->
 
 <sub>The lists above update themselves from <a href="profile.json">profile.json</a> and live data.</sub>
