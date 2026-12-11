@@ -7,7 +7,7 @@ I build AI agents for telecom networks in the open with [OpenAN](https://github.
 <!-- projects starts -->
 - **[Maister](https://maister.onrender.com)**: a daily, Wordle-style game that trains system-design judgement for senior engineers. It has back-of-envelope estimation, swipe cards, timed tests and AI-written interview prep, in English and Turkish. <sub>v0.39.5 live</sub>
 - **[Dark-Knight](https://github.com/acar-murat/dark-knight)**: open-source dark mode for every website. It rewrites a site's own colours instead of inverting the page, so photos and brand colours stay natural. <sub>[v1.0.2 on Firefox Add-ons](https://addons.mozilla.org/firefox/addon/dark-knight-vision/) · updated 2026-11-23</sub>
-- **[Ötüken](https://github.com/acar-murat/otuken)**: a 4v4 mobile hero brawler drawn from Turkic mythology. Unity and C#, and everything (arena, heroes, effects, sound, UI) is generated from code. <sub>updated 2026-12-08</sub>
+- **[Ötüken](https://github.com/acar-murat/otuken)**: a 4v4 mobile hero brawler drawn from Turkic mythology. Unity and C#, and everything (arena, heroes, effects, sound, UI) is generated from code. <sub>updated 2026-12-11</sub>
 <!-- projects ends -->
 
 ### Recently merged upstream
@@ -24,11 +24,11 @@ I build AI agents for telecom networks in the open with [OpenAN](https://github.
 ### Latest commits
 
 <!-- recent_commits starts -->
-- [Device test: absolute log paths for simctl launch (relative ones made every iOS launch …](https://github.com/acar-murat/otuken/commit/8152ce3bd71bdc26072cdaed438e4357af458d5c) · `otuken` · 2026-11-24
-- [Device test: Safari control launch and an iOS 18 simulator next to the newest one](https://github.com/acar-murat/otuken/commit/aabee73968f26f11aaf6fdd480ec5cc24b32cf86) · `otuken` · 2026-11-24
-- [Release: attach only the APK and the .ipa](https://github.com/acar-murat/otuken/commit/16ec15f70d4e1e97f613ceda3adf2bece3e51cc7) · `otuken` · 2026-11-24
-- [Device test: open Simulator.app so the headless boot completes, retry the launch](https://github.com/acar-murat/otuken/commit/d9fc2bd482a8056eb79253da904658a6ebe69037) · `otuken` · 2026-11-24
-- [Semantic versioning: VERSION file stamps the app version and build numbers, versioned f…](https://github.com/acar-murat/otuken/commit/c10523d7f79720c6ad5dc8ee75c8f97937e26c37) · `otuken` · 2026-11-24
+- [iOS build: macOS 26 runner with Xcode 26 (the 4.7 template needs the iOS 26 SDK)](https://github.com/acar-murat/otuken/commit/ce6d6e3f5a9204b70d00ec91cff54eec13d90b02) · `otuken` · 2026-12-10
+- [Emulator smoke test on GitHub Actions: boot, start a bots match, screenshots, seeded ad…](https://github.com/acar-murat/otuken/commit/07e77b61b4666725f2f7090abf49e58f4338e9c5) · `otuken` · 2026-12-10
+- [Brief for Ötüken](https://github.com/acar-murat/otuken-testers/commit/29aff2dcc0c48154673501e8cf26fa040ccd2024) · `otuken-testers` · 2026-12-10
+- [Initial commit](https://github.com/acar-murat/otuken-testers/commit/0ec1738dc9e1e5f87e8a1b18c97c101b8c3f9726) · `otuken-testers` · 2026-12-10
+- [Android build on Linux CI (tools/android_ci.sh, Android build workflow): emulator x86_6…](https://github.com/acar-murat/otuken/commit/506fc95e22764593b1b2a8158d191de0a068a750) · `otuken` · 2026-12-10
 <!-- recent_commits ends -->
 
 <sub>The lists above update themselves from <a href="profile.json">profile.json</a> and live data.</sub>
