@@ -24,11 +24,11 @@ I build AI agents for telecom networks in the open with [OpenAN](https://github.
 ### Latest commits
 
 <!-- recent_commits starts -->
-- [iOS build: macOS 26 runner with Xcode 26 (the 4.7 template needs the iOS 26 SDK)](https://github.com/acar-murat/otuken/commit/ce6d6e3f5a9204b70d00ec91cff54eec13d90b02) · `otuken` · 2026-12-10
-- [Emulator smoke test on GitHub Actions: boot, start a bots match, screenshots, seeded ad…](https://github.com/acar-murat/otuken/commit/07e77b61b4666725f2f7090abf49e58f4338e9c5) · `otuken` · 2026-12-10
-- [Brief for Ötüken](https://github.com/acar-murat/otuken-testers/commit/29aff2dcc0c48154673501e8cf26fa040ccd2024) · `otuken-testers` · 2026-12-10
-- [Initial commit](https://github.com/acar-murat/otuken-testers/commit/0ec1738dc9e1e5f87e8a1b18c97c101b8c3f9726) · `otuken-testers` · 2026-12-10
-- [Android build on Linux CI (tools/android_ci.sh, Android build workflow): emulator x86_6…](https://github.com/acar-murat/otuken/commit/506fc95e22764593b1b2a8158d191de0a068a750) · `otuken` · 2026-12-10
+- [Document project technology stack, architecture, and design history](https://github.com/acar-murat/dr-sim/commit/26c34ee0d9c003bef223283885b101a0490e4d83) · `dr-sim` · 2026-12-15
+- [Add comprehensive tests for 8-layer procedural shaders, ACES sky, and Urban Avenue course](https://github.com/acar-murat/dr-sim/commit/f6af034429e54d69d78a8304e63d94874870d920) · `dr-sim` · 2026-12-15
+- [Apply 8-layer procedural PBR shaders, cloud sky, 30 m/s cloud shadows, and Urban Avenue…](https://github.com/acar-murat/dr-sim/commit/f177a728840e7c3dfcef095afafa7f8d2e9e5213) · `dr-sim` · 2026-12-15
+- [Add Overpass mirror fallback for reliable real-world OSM 3D buildings](https://github.com/acar-murat/dr-sim/commit/ebeded505032acd247a093eb5f8075ed758230d6) · `dr-sim` · 2026-12-15
+- [Fix building wall culling, parallelize Zoom-17 satellite tiles, and balance ACES exposure](https://github.com/acar-murat/dr-sim/commit/aedcd19bb8e0327bd5151357a9ae9cf9aab394f6) · `dr-sim` · 2026-12-15
 <!-- recent_commits ends -->
 
 <sub>The lists above update themselves from <a href="profile.json">profile.json</a> and live data.</sub>
