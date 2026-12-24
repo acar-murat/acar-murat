@@ -24,11 +24,11 @@ I build AI agents for telecom networks in the open with [OpenAN](https://github.
 ### Latest commits
 
 <!-- recent_commits starts -->
+- [Version 0.2.0: spells skill (a spell book of 18 named agent commands such as checkpoint…](https://github.com/acar-murat/game-feel-spellbook/commit/9bb557bdf38be2a78ab17b098e05ae5ad9894509) · `game-feel-spellbook` · 2026-12-24
 - [Game feel spellbook: game-feel, prompt-spellbook and swarm-gamedev skills, time-scale g…](https://github.com/acar-murat/game-feel-spellbook/commit/5ac3f12dbbccc258e248f70d089802532cdf90c5) · `game-feel-spellbook` · 2026-12-18
 - [Document project technology stack, architecture, and design history](https://github.com/acar-murat/dr-sim/commit/26c34ee0d9c003bef223283885b101a0490e4d83) · `dr-sim` · 2026-12-15
 - [Add comprehensive tests for 8-layer procedural shaders, ACES sky, and Urban Avenue course](https://github.com/acar-murat/dr-sim/commit/f6af034429e54d69d78a8304e63d94874870d920) · `dr-sim` · 2026-12-15
 - [Apply 8-layer procedural PBR shaders, cloud sky, 30 m/s cloud shadows, and Urban Avenue…](https://github.com/acar-murat/dr-sim/commit/f177a728840e7c3dfcef095afafa7f8d2e9e5213) · `dr-sim` · 2026-12-15
-- [Add Overpass mirror fallback for reliable real-world OSM 3D buildings](https://github.com/acar-murat/dr-sim/commit/ebeded505032acd247a093eb5f8075ed758230d6) · `dr-sim` · 2026-12-15
 <!-- recent_commits ends -->
 
 <sub>The lists above update themselves from <a href="profile.json">profile.json</a> and live data.</sub>
