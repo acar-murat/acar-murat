@@ -24,11 +24,11 @@ I build AI agents for telecom networks in the open with [OpenAN](https://github.
 ### Latest commits
 
 <!-- recent_commits starts -->
+- [Social preview image (1280x640) for link cards: the banner with the before/after line](https://github.com/acar-murat/game-feel-spellbook/commit/0b647008e1c6842beaa87e4720abfe682d7a6650) · `game-feel-spellbook` · 2026-12-25
 - [Version 0.3.0: the twelve-word realism ladder in prompt-spellbook (procedural noise, no…](https://github.com/acar-murat/game-feel-spellbook/commit/9eca32cc31307297947279c7c4af82d76086cf3d) · `game-feel-spellbook` · 2026-12-24
 - [Version 0.2.0: spells skill (a spell book of 18 named agent commands such as checkpoint…](https://github.com/acar-murat/game-feel-spellbook/commit/9bb557bdf38be2a78ab17b098e05ae5ad9894509) · `game-feel-spellbook` · 2026-12-24
 - [Game feel spellbook: game-feel, prompt-spellbook and swarm-gamedev skills, time-scale g…](https://github.com/acar-murat/game-feel-spellbook/commit/5ac3f12dbbccc258e248f70d089802532cdf90c5) · `game-feel-spellbook` · 2026-12-18
 - [Document project technology stack, architecture, and design history](https://github.com/acar-murat/dr-sim/commit/26c34ee0d9c003bef223283885b101a0490e4d83) · `dr-sim` · 2026-12-15
-- [Add comprehensive tests for 8-layer procedural shaders, ACES sky, and Urban Avenue course](https://github.com/acar-murat/dr-sim/commit/f6af034429e54d69d78a8304e63d94874870d920) · `dr-sim` · 2026-12-15
 <!-- recent_commits ends -->
 
 <sub>The lists above update themselves from <a href="profile.json">profile.json</a> and live data.</sub>
