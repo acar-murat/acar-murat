@@ -13,12 +13,12 @@ I build AI agents for telecom networks in the open with [OpenAN](https://github.
 ### Recently merged upstream
 
 <!-- recent_prs starts -->
+- [fix(online-install): apply new LLM settings when the wizard is re-run](https://github.com/project-openan/openan-installation/pull/77) · `project-openan/openan-installation` · 2026-12-28
+- [fix(offline-install-compose): make install.sh --eval run to the end](https://github.com/project-openan/openan-installation/pull/78) · `project-openan/openan-installation` · 2026-12-28
 - [fix(plugins): rebuild the registry-center bundle with axios 1.20.0](https://github.com/project-openan/openan-portal/pull/112) · `project-openan/openan-portal` · 2026-12-08
 - [ci: fail when axios, js-yaml or follow-redirects fall back, and report npm audit](https://github.com/project-openan/openan-portal/pull/105) · `project-openan/openan-portal` · 2026-12-03
 - [fix(registry-center-web): raise axios to ^1.20.0 and pin follow-redirects](https://github.com/project-openan/registry-center/pull/103) · `project-openan/registry-center` · 2026-12-02
 - [升级 axios 与 js-yaml 至已修复版本 / fix(deps): raise axios to ^1.20.0 and js-yaml to ^4.3.2](https://github.com/project-openan/openan-portal/pull/102) · `project-openan/openan-portal` · 2026-12-01
-- [fix(workflow-designer): raise axios to ^1.20.0 and js-yaml to ^4.3.2](https://github.com/project-openan/orchestration-center/pull/216) · `project-openan/orchestration-center` · 2026-11-30
-- [feat(energy-saving-demo): add the Energy-Saving UC demo](https://github.com/project-openan/openan-demo/pull/47) · `project-openan/openan-demo` · 2026-11-26
 <!-- recent_prs ends -->
 
 ### Latest commits
