@@ -69,11 +69,11 @@ def recent_prs(user, n):
             for i in res["items"]]
 
 
-def recent_commits(user, n):
+def recent_commits(user, n, hide=()):
     repos = gh(f"/users/{user}/repos", type="owner", sort="pushed", per_page=30)
     commits = []
     for r in repos:
-        if r["fork"] or r["private"] or r["name"] == user:
+        if r["fork"] or r["private"] or r["name"] == user or r["name"] in hide:
             continue
         # The API's author= filter misses commits made with a noreply address, so filter here.
         for c in try_(gh, f"/repos/{r['full_name']}/commits", per_page=30) or []:
@@ -113,7 +113,7 @@ def main():
     text = README.read_text(encoding="utf-8")
     text = replace(text, "projects", [project_line(p) for p in cfg["projects"]])
     text = replace(text, "recent_prs", try_(recent_prs, user, cfg.get("recent_prs", 6)))
-    text = replace(text, "recent_commits", try_(recent_commits, user, cfg.get("recent_commits", 5)))
+    text = replace(text, "recent_commits", try_(recent_commits, user, cfg.get("recent_commits", 5), cfg.get("hide", [])))
     README.write_text(text, encoding="utf-8", newline="\n")
     try_(sync_bio, cfg.get("bio", ""))
 

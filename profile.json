@@ -18,8 +18,14 @@
       "name": "Ötüken",
       "repo": "acar-murat/otuken",
       "blurb": "a 4v4 mobile hero brawler drawn from Turkic mythology. Unity and C#, and everything (arena, heroes, effects, sound, UI) is generated from code."
+    },
+    {
+      "name": "Game Feel Spellbook",
+      "repo": "acar-murat/game-feel-spellbook",
+      "blurb": "a plugin for coding agents that turns \"make it feel punchy\" into hitstop, screen shake and hit flash, with values you can actually build."
     }
   ],
   "recent_prs": 6,
-  "recent_commits": 5
+  "recent_commits": 5,
+  "hide": ["dr-sim"]
 }
