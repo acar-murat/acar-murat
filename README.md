@@ -14,12 +14,12 @@ I build AI agents for telecom networks in the open with [OpenAN](https://github.
 ### Recently merged upstream
 
 <!-- recent_prs starts -->
+- [fix(prompt): report empty or invalid scenario-recognition content as an LLM error](https://github.com/project-openan/a2a-t-sdk-java/pull/222) · `project-openan/a2a-t-sdk-java` · 2026-12-31
 - [docs(config): state which LLM keys are required and where they are read from](https://github.com/project-openan/a2a-t-sdk-python/pull/147) · `project-openan/a2a-t-sdk-python` · 2026-12-30
 - [fix(negotiation): read round and maxRounds as integers from the wire](https://github.com/project-openan/a2a-t-sdk-python/pull/146) · `project-openan/a2a-t-sdk-python` · 2026-12-30
 - [fix(deps): declare httpx as a runtime dependency](https://github.com/project-openan/a2a-t-sdk-python/pull/148) · `project-openan/a2a-t-sdk-python` · 2026-12-30
 - [fix(installers): wait for the MetalLB webhook before applying the pool](https://github.com/project-openan/openan-installation/pull/82) · `project-openan/openan-installation` · 2026-12-29
 - [fix(deps): raise axios to ^1.22.0 and es-toolkit to 1.54.0](https://github.com/project-openan/openan-portal/pull/126) · `project-openan/openan-portal` · 2026-12-29
-- [fix(workflow-designer): update dependencies with published advisories](https://github.com/project-openan/orchestration-center/pull/259) · `project-openan/orchestration-center` · 2026-12-29
 <!-- recent_prs ends -->
 
 ### Latest commits
